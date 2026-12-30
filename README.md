@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Willis 👋
 
-<!--
-**WillisRH/WillisRH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack developer · Backend services & APIs · Jakarta, Indonesia**
 
-Here are some ideas to get you started:
+[Portfolio](https://willis.my.id) · [CV](https://willis.my.id/cv)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👋 A little about me
+I'm Willis Rihatman Joko Kanon, a full-stack developer focused on backend services, API design and database modeling. I started coding with Minecraft plugins and have been building for around six years.
+
+I study Public Health at Universitas Airlangga, freelance on Fiverr with 100+ satisfied clients, and founded DECADE, an IT club at my high school.
+
+### ✨ Featured work
+**[Printfolio](https://github.com/WillisRH/printfolio)** — Photo and flipbook printing in the browser, with local processing. [Try the app →](https://printfolio-kappa.vercel.app)
+
+**[KeuanganKu](https://github.com/WillisRH/KeuanganKu)** — A web app for personal finance records.
+
+**[AskMe](https://github.com/WillisRH/AskMe)** — A place for friends to ask anonymous questions.
+
+### 🛠️ Tech stack
+**Frontend:** React · Next.js
+
+**Backend:** Node.js · Express · Python · Java
+
+**Data:** MongoDB · MySQL
+
+### 🌐 Find me
+[willis.my.id](https://willis.my.id) · Thanks for stopping by!
